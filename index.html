@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Cart UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body class="light-theme">
+
+    <div class="container">
+
+        <!-- LEFT SIDE -->
+        <section class="products-section">
+
+            <!-- CART COUNT -->
+            <div class="cart-count">
+                <div class="left">
+                    <span>🛍</span>
+                    <p>Cart Items</p>
+                    <h3 id="cart-items">0</h3>
+                </div>
+                <div class="right">
+                    <button class="ThemeChange"><i class="ri-moon-fill"></i></button>
+                </div>
+            </div>
+
+            <!-- PRODUCTS -->
+            <div class="products">
+
+                <div class="product-card">
+                    <div class="up">
+                        <img src="https://via.placeholder.com/300" alt="Product">
+                    </div>
+                    <div class="low">
+                        <h3>Wireless Speaker</h3>
+                        <p>Deep bass with crystal clear audio</p>
+                        <div class="product-footer">
+                            <span class="price">₹2,499</span>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RIGHT SIDE -->
+        <aside class="cart-section">
+            <h2>My Cart <i class="ri-shopping-cart-fill"></i></h2>
+
+            <h1 id="emptycart">Your Cart is empty right now!</h1>
+
+            <div class="addedproducts"></div>
+
+            <div class="cart-footer">
+                <p>Total</p>
+                <h3>₹ 0</h3>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
